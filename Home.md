@@ -1,4 +1,4 @@
-![calendar](https://raw.githubusercontent.com/nevmenandr/museums2024/main/calendar4.png)
+![calendar](https://raw.githubusercontent.com/nevmenandr/museums2024/main/calendar6.png)
 
 * [[Музей И.С. Тургенева]] 17.10.2023
 * [[Государственный музей архитектуры имени А. В. Щусева]] 🏢 12.06.2024 
