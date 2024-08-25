@@ -46,7 +46,7 @@
 * Переделкино: Пастернак, Евтушенко, Чуковский, поселение Внуковское, ДСК «Мичуринец»
 * РГБ
 * Музей Лермонтова
-* [Московский дом Достоевского](https://www.afisha.ru/msk/museum/moskovskiy-dom-dostoevskogo-7385/)
+* Московский дом Достоевского, [site](https://www.afisha.ru/msk/museum/moskovskiy-dom-dostoevskogo-7385/)
 
 --------
 
